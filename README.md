@@ -1,16 +1,14 @@
 <div align="center">
 
-# Manish Maiti
-
 <a href="https://manish-maiti-portfolio.onrender.com" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Creative+Frontend+%26+Full-Stack+Developer;3D+Web+Craftsman+(Three.js+%2B+React+Three+Fiber);Angular+18+%26+TypeScript+Engineer;Python+%26+Flask+ML+Application+Builder" alt="Manish Maiti - Creative Frontend & Full-Stack Developer" />
+  <img src="https://raw.githubusercontent.com/Manish-51/Manish-51/main/assets/header.svg" alt="Manish Maiti - Creative Frontend & Full-Stack Developer" width="100%" />
 </a>
 
-<p>
-  🎓 <b>BCA (Hons.) Student at Brainware University</b> &nbsp;&bull;&nbsp;
-  💼 <b>Open to SWE &amp; Frontend Internships / Full-Time Roles</b> &nbsp;&bull;&nbsp;
-  📍 <b>India</b>
-</p>
+<br />
+
+<a href="https://manish-maiti-portfolio.onrender.com" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=19&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=34&lines=Building+GPU-Accelerated+3D+Web+Experiences;React+%2B+Three.js+%2B+React+Three+Fiber+%2B+GSAP;Angular+18+%2B+TypeScript+%2B+RxJS+Architecture;Python+%2B+Flask+%2B+Machine+Learning+Portals" alt="Dynamic Role Tagline" />
+</a>
 
 <p>
   <a href="https://manish-maiti-portfolio.onrender.com" target="_blank">
