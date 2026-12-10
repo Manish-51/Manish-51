@@ -1,0 +1,39 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manish Maiti - Let's build something extraordinary together">
+  <defs>
+    <clipPath id="footerClip">
+      <rect width="1200" height="110" rx="14" />
+    </clipPath>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A13" />
+      <stop offset="50%" stop-color="#0B1222" />
+      <stop offset="100%" stop-color="#101B34" />
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="fWave" x1="0" y1="0" x2="1200" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="110" fill="url(#fBg)" />
+    <path d="M0 0 L 1200 0 L 1200 32 C 950 58, 680 12, 420 38 C 210 58, 90 22, 0 36 Z" fill="url(#fWave)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 0 L 1200 0 L 1200 32 C 950 58, 680 12, 420 38 C 210 58, 90 22, 0 36 Z;
+                M0 0 L 1200 0 L 1200 40 C 930 14, 660 56, 410 26 C 200 10, 80 48, 0 28 Z;
+                M0 0 L 1200 0 L 1200 32 C 950 58, 680 12, 420 38 C 210 58, 90 22, 0 36 Z" />
+    </path>
+
+    <text x="600" y="58" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+      Let's Build Something Extraordinary Together
+    </text>
+    <text x="600" y="84" text-anchor="middle" fill="#93C5FD" font-family="Consolas, 'Courier New', monospace" font-size="12.5">
+      Open to Software Engineering, Frontend &amp; Full-Stack Opportunities  •  India
+    </text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="108.5" rx="13.25" stroke="url(#fBorder)" stroke-width="1.5" />
+</svg>

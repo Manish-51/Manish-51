@@ -30,30 +30,46 @@
 
 ---
 
-### ⚡ About Me
+### ⚡ Engineering Focus
 
-> *"I engineer fast, accessible, and visually memorable web applications — bridging interactive 3D interfaces with clean full-stack architecture."*
+> *"I bridge interactive 3D web craft with reliable full-stack engineering — shipping fast, accessible, and memorable products."*
 
-- 🎨 **Interactive & 3D Web**: Building GPU-accelerated experiences with **React, Three.js, React Three Fiber, and GSAP**.
-- 🧩 **Enterprise Frontend**: Architecting type-safe, reactive SPAs with **Angular 18, TypeScript, and RxJS**.
-- 🤖 **Full-Stack & Applied ML**: Developing end-to-end **Python / Flask** portals backed by **scikit-learn** predictive models and automated test suites.
-- 🎯 **Currently Seeking**: **Frontend Developer**, **Full-Stack**, or **Software Engineering** internships and entry-level roles where product polish and code quality matter.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎨 Creative Frontend &amp; 3D Web</h4>
+      <ul>
+        <li><b>Interactive 3D &amp; Motion:</b> GPU-accelerated scenes, shaders, and camera choreography with <code>React</code>, <code>Three.js</code>, <code>R3F</code>, and <code>GSAP</code>.</li>
+        <li><b>Enterprise SPAs:</b> Modular, type-safe component systems and reactive streams using <code>Angular 18</code>, <code>TypeScript</code>, and <code>RxJS</code>.</li>
+        <li><b>UI Craft:</b> Responsive, accessible interfaces built with <code>Tailwind CSS</code> and clean design tokens.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Full-Stack, ML &amp; Reliability</h4>
+      <ul>
+        <li><b>Web Backends &amp; ML:</b> End-to-end <code>Python</code> &amp; <code>Flask</code> portals integrating <code>scikit-learn</code> predictive models and data pipelines.</li>
+        <li><b>Quality-First Delivery:</b> Automated test suites, structured documentation, and clean Git workflows.</li>
+        <li><b>Availability:</b> Actively seeking <b>Frontend</b>, <b>Full-Stack</b>, or <b>SWE Internships &amp; Entry-Level Roles</b>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🚀 Featured Projects
 
-| Project | What It Does | Tech Stack | Links |
+| Project | Highlights & Engineering Impact | Stack | Links |
 | :--- | :--- | :--- | :---: |
-| 🎬 **Cinematic 3D Portfolio** | Interactive 3D portfolio with smooth camera choreography, custom shaders, and responsive UI. | `React` `Three.js` `R3F` `GSAP` `Tailwind` | [Live Demo](https://manish-maiti-portfolio.onrender.com) &bull; [Code](https://github.com/Manish-51/Portfolio) |
-| 🎓 **Academic Performance Portal (NCSAPAP)** | Institutional ML early-warning web portal forecasting student SGPA/CGPA (`R² 0.877`, 31 automated tests). | `Python` `Flask` `scikit-learn` `Pandas` | [Code](https://github.com/Manish-51/Student-Academic-Performance-Prediction) |
-| 💳 **Splitwise Pro (Expense Tracker)** | Multi-user expense splitting and balance tracking app powered by reactive state streams. | `Angular 18` `TypeScript` `RxJS` `Bootstrap` | [Code](https://github.com/Manish-51/Expense-Tracker) |
-| 🧠 **Interactive Quiz Application** | Timed assessment engine featuring dynamic scoring, live state transitions, and responsive UX. | `JavaScript` `HTML5` `CSS3` | [Code](https://github.com/Manish-51/Quiz-App) |
+| 🎬 **Cinematic 3D Portfolio** | Immersive 3D web showcase featuring custom shaders, smooth camera transitions, and responsive motion choreography. | `React` `Three.js` `R3F` `GSAP` `Tailwind` | [Live Demo](https://manish-maiti-portfolio.onrender.com) &bull; [Code](https://github.com/Manish-51/Portfolio) |
+| 🎓 **Academic Performance Portal (NCSAPAP)** | Institutional ML early-warning web portal forecasting student SGPA/CGPA trajectories (`R² 0.877`, 31 automated tests). | `Python` `Flask` `scikit-learn` `Pandas` | [Code](https://github.com/Manish-51/Student-Academic-Performance-Prediction) |
+| 💳 **Splitwise Pro (Expense Tracker)** | Multi-user expense splitting and balance tracking SPA powered by reactive RxJS state streams. | `Angular 18` `TypeScript` `RxJS` `Bootstrap` | [Code](https://github.com/Manish-51/Expense-Tracker) |
+| 🧠 **Interactive Quiz Application** | Timed assessment engine with dynamic scoring, live state transitions, and responsive layout. | `JavaScript` `HTML5` `CSS3` | [Code](https://github.com/Manish-51/Quiz-App) |
 | 💎 **Crystal Heart Animation** | Procedural mathematical visualization exploring real-time Canvas and CSS rendering. | `JavaScript` `Canvas` `CSS3` | [Code](https://github.com/Manish-51/Crystal-Heart-Animation) |
 
 ---
 
-### 🛠️ Technical Skills
+### 🛠️ Technical Arsenal
 
 <div align="center">
 
@@ -64,7 +80,7 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 
-**Frameworks, 3D & Styling**  
+**Frontend, 3D & Styling**  
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/Angular_18-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular 18" />
 <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
@@ -84,10 +100,10 @@
 
 ---
 
-### 📊 GitHub Activity & Insights
+### 📊 GitHub Activity & Live Insights
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Manish-51&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&hide_rank=true" alt="Manish's GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Manish-51&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&hide_rank=true&hide=issues,prs" alt="Manish's GitHub Stats" width="49%" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Manish-51&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" width="49%" />
   <br />
   <img src="https://streak-stats.demolab.com/?user=Manish-51&theme=tokyonight&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&date_format=M%20j%5B%2C%20Y%5D" alt="Manish's GitHub Streak" width="98%" />
@@ -101,9 +117,10 @@
   <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Manish-51/Manish-51/output/snake.svg" width="100%" />
 </picture>
 
----
+<br />
 
 <div align="center">
-  <b>Let's build something great together.</b><br />
-  <sub>Reach out via <a href="mailto:maitimanish1924@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/manish-maiti">LinkedIn</a> &bull; View live work at <a href="https://manish-maiti-portfolio.onrender.com">manish-maiti-portfolio.onrender.com</a></sub>
+  <a href="mailto:maitimanish1924@gmail.com">
+    <img src="https://raw.githubusercontent.com/Manish-51/Manish-51/main/assets/footer.svg" alt="Let's Build Something Extraordinary Together" width="100%" />
+  </a>
 </div>
